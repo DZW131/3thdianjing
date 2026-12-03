@@ -423,3 +423,11 @@ python evaluate.py \
 ```
 
 建议优先比较 `per_class_metrics.csv` 中 Z 线、M 线、心肌侧管的 IoU/Dice/Recall，并额外观察 T 管的假阳性是否下降；可视化重点看 `visualizations/*_composite.png` 中细长结构连续性和误分到 T 管的情况。
+
+## 肌节结构建模研究
+
+除上述分割训练外，仓库还包含独立的 SarcGraph/肌原纤维结构建模研究代码与实验记录。该研究目前仍处于候选结构生成和验证阶段，尚未实现经解剖关系真值验证的可靠全图肌节重建。数据、模型权重及 `outputs/` 实验产物不随仓库分发。
+
+- 研究范围、输入约定和复现入口：[docs/SARCOMERE_RESEARCH_README.md](docs/SARCOMERE_RESEARCH_README.md)
+- 按时间整理的实验记录：`docs/SARCOMERE_*.md`、`docs/SARCGRAPH_*.md`、`docs/MYOFIBRIL_*.md`
+- CPU 图结构研究依赖：`requirements-sarcomere-graph.txt`
